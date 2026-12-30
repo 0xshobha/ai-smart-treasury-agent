@@ -4,7 +4,7 @@
   "description": "Autonomous AI agent for crypto treasury management using Tether WDK and OpenClaw.",
   "main": "agent/index.ts",
   "scripts": {
-    "start": "node init && ts-node agent/index.ts",
+    "start": "ts-node agent/index.ts",
     "test": "ts-node test/index.test.ts"
   },
   "dependencies": {
